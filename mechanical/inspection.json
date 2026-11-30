@@ -1,0 +1,50 @@
+[
+  {
+    "part": "enclosure-body",
+    "bounds_mm": [
+      -55.0000001,
+      -55.0000001,
+      4.9999999,
+      55.0000001,
+      55.0,
+      38.00000010000002
+    ],
+    "size_mm": [
+      110.0000002,
+      110.0000001,
+      33.000000200000024
+    ],
+    "valid_brep": true,
+    "solids": 1,
+    "source_triangles": 33716,
+    "triangles": 33706,
+    "removed_numerical_degenerate_faces": 10,
+    "stl_watertight": true,
+    "stl_linear_deflection_mm": 0.08,
+    "stl_angular_deflection_rad": 0.25
+  },
+  {
+    "part": "bottom-cover",
+    "bounds_mm": [
+      -52.1,
+      -52.1000001,
+      4.999999899999987,
+      52.1,
+      52.1000001,
+      6.8500000000000005
+    ],
+    "size_mm": [
+      104.2,
+      104.2000002,
+      1.8500001000000132
+    ],
+    "valid_brep": true,
+    "solids": 1,
+    "source_triangles": 11546,
+    "triangles": 11546,
+    "removed_numerical_degenerate_faces": 0,
+    "stl_watertight": true,
+    "stl_linear_deflection_mm": 0.08,
+    "stl_angular_deflection_rad": 0.25
+  }
+]

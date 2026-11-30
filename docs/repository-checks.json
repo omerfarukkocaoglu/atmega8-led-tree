@@ -1,0 +1,60 @@
+{
+  "scope": "Repository/source checks only; no firmware compilation, electrical measurement or simulation",
+  "checks": [
+    {
+      "check": "firmware_integrity",
+      "status": "passed",
+      "detail": "Byte-for-byte SHA-256 matches the supplied working sketch"
+    },
+    {
+      "check": "matrix_and_resistors",
+      "status": "passed",
+      "detail": "All 30 reference pairs, physical pins, columns and resistor values agree"
+    },
+    {
+      "check": "firmware_pin_review",
+      "status": "passed",
+      "detail": "Source register masks agree with final S/K/control/ADC pins; this is a source check, not execution"
+    },
+    {
+      "check": "glyph_masks",
+      "status": "passed",
+      "detail": "Z/Heart/\u00d6 masks decoded; Z excludes L16 and L22"
+    },
+    {
+      "check": "effect_table_size",
+      "status": "passed",
+      "detail": "3120 packed keyframe bytes, consistent with 48/64/48/48 frames"
+    },
+    {
+      "check": "relative_links",
+      "status": "passed",
+      "detail": "100 local Markdown links/images resolve"
+    },
+    {
+      "check": "personal_paths",
+      "status": "passed",
+      "detail": "No personal Windows user paths found in readable publication text/STEP files"
+    },
+    {
+      "check": "build_artifacts",
+      "status": "passed",
+      "detail": "No temporary firmware build products in the publication folder"
+    },
+    {
+      "check": "large_files",
+      "status": "passed",
+      "detail": "No file exceeds 100 MB in the publication folder"
+    },
+    {
+      "check": "color_totals",
+      "status": "passed",
+      "detail": "8 red, 8 green, 7 blue, 7 yellow; consistent with reviewed front photo/layout"
+    },
+    {
+      "check": "cad_record",
+      "status": "passed",
+      "detail": "Both STEP parts are valid single solids; derived STL meshes were checked watertight"
+    }
+  ]
+}

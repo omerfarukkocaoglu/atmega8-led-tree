@@ -1,0 +1,20 @@
+{
+  "source_duration_seconds": 59.839063,
+  "full_clip_seconds": [
+    0,
+    59.839063
+  ],
+  "short_clip_seconds": [
+    12,
+    36
+  ],
+  "poster_source_seconds": 40,
+  "web_codec": "H.264",
+  "web_resolution": [
+    720,
+    1280
+  ],
+  "web_fps": 30,
+  "audio": "removed from web copies",
+  "metadata": "removed from web copies"
+}

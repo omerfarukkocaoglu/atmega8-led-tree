@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.ino text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.SLDPRT binary
+*.step text
+*.stl binary
+*.png binary
+*.jpg binary
+*.mp4 binary

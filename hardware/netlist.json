@@ -1,0 +1,657 @@
+{
+  "format": "documentation-netlist-v1; not a Cirkit Designer import format",
+  "mcu": "ATmega8A-PU",
+  "package": "DIP-28",
+  "clock_hz": 1000000,
+  "pins": [
+    {
+      "pin": 1,
+      "port": "PC6 / RESET",
+      "net": "RESET",
+      "note": "R_RESET to +5V; ISP RESET"
+    },
+    {
+      "pin": 2,
+      "port": "PD0 / RXD",
+      "net": "NC",
+      "note": "Unused; target UART disabled"
+    },
+    {
+      "pin": 3,
+      "port": "PD1 / TXD",
+      "net": "K4",
+      "note": "LED cathode column 4"
+    },
+    {
+      "pin": 4,
+      "port": "PD2 / INT0",
+      "net": "BUTTON",
+      "note": "SW1 to GND; internal pullup"
+    },
+    {
+      "pin": 5,
+      "port": "PD3 / INT1",
+      "net": "SLOW",
+      "note": "SW2 slow contact to GND; internal pullup"
+    },
+    {
+      "pin": 6,
+      "port": "PD4 / XCK/T0",
+      "net": "FAST",
+      "note": "SW2 fast contact to GND; internal pullup"
+    },
+    {
+      "pin": 7,
+      "port": "VCC",
+      "net": "+5V",
+      "note": "C1 to pin 8; 3.3 V only during direct ESP32 ISP"
+    },
+    {
+      "pin": 8,
+      "port": "GND",
+      "net": "GND",
+      "note": "Common ground"
+    },
+    {
+      "pin": 9,
+      "port": "PB6 / XTAL1",
+      "net": "NC",
+      "note": "Internal RC clock; no crystal"
+    },
+    {
+      "pin": 10,
+      "port": "PB7 / XTAL2",
+      "net": "NC",
+      "note": "Internal RC clock; no crystal"
+    },
+    {
+      "pin": 11,
+      "port": "PD5",
+      "net": "S1",
+      "note": "Anode row 1 via individual resistors"
+    },
+    {
+      "pin": 12,
+      "port": "PD6",
+      "net": "S2",
+      "note": "Anode row 2 via individual resistors"
+    },
+    {
+      "pin": 13,
+      "port": "PD7",
+      "net": "S3",
+      "note": "Anode row 3 via individual resistors"
+    },
+    {
+      "pin": 14,
+      "port": "PB0",
+      "net": "S4",
+      "note": "Anode row 4 via individual resistors"
+    },
+    {
+      "pin": 15,
+      "port": "PB1",
+      "net": "S5",
+      "note": "Anode row 5 via individual resistors"
+    },
+    {
+      "pin": 16,
+      "port": "PB2 / SS",
+      "net": "NC",
+      "note": "Unused"
+    },
+    {
+      "pin": 17,
+      "port": "PB3 / MOSI",
+      "net": "ISP_MOSI",
+      "note": "Reserved for programming"
+    },
+    {
+      "pin": 18,
+      "port": "PB4 / MISO",
+      "net": "ISP_MISO",
+      "note": "Reserved for programming"
+    },
+    {
+      "pin": 19,
+      "port": "PB5 / SCK",
+      "net": "ISP_SCK",
+      "note": "Reserved for programming"
+    },
+    {
+      "pin": 20,
+      "port": "AVCC",
+      "net": "+5V",
+      "note": "C2 to pin 22"
+    },
+    {
+      "pin": 21,
+      "port": "AREF",
+      "net": "AREF",
+      "note": "C3 to GND; not directly to +5V"
+    },
+    {
+      "pin": 22,
+      "port": "GND",
+      "net": "GND",
+      "note": "Common ground"
+    },
+    {
+      "pin": 23,
+      "port": "PC0 / ADC0",
+      "net": "POT_WIPER",
+      "note": "RV1 wiper"
+    },
+    {
+      "pin": 24,
+      "port": "PC1",
+      "net": "K1",
+      "note": "LED cathode column 1"
+    },
+    {
+      "pin": 25,
+      "port": "PC2",
+      "net": "K2",
+      "note": "LED cathode column 2"
+    },
+    {
+      "pin": 26,
+      "port": "PC3",
+      "net": "K3",
+      "note": "LED cathode column 3"
+    },
+    {
+      "pin": 27,
+      "port": "PC4",
+      "net": "K5",
+      "note": "LED cathode column 5"
+    },
+    {
+      "pin": 28,
+      "port": "PC5",
+      "net": "K6",
+      "note": "LED cathode column 6"
+    }
+  ],
+  "branches": [
+    {
+      "led": "L1",
+      "resistor": "R1",
+      "ohms": 1000,
+      "color": "red",
+      "row": "S1",
+      "row_pin": 11,
+      "row_port": "PD5",
+      "column": "K1",
+      "column_pin": 24,
+      "column_port": "PC1",
+      "path": "S1 -> R1 -> L1.anode; L1.cathode -> K1"
+    },
+    {
+      "led": "L2",
+      "resistor": "R2",
+      "ohms": 1000,
+      "color": "green",
+      "row": "S1",
+      "row_pin": 11,
+      "row_port": "PD5",
+      "column": "K2",
+      "column_pin": 25,
+      "column_port": "PC2",
+      "path": "S1 -> R2 -> L2.anode; L2.cathode -> K2"
+    },
+    {
+      "led": "L3",
+      "resistor": "R3",
+      "ohms": 1000,
+      "color": "yellow",
+      "row": "S1",
+      "row_pin": 11,
+      "row_port": "PD5",
+      "column": "K3",
+      "column_pin": 26,
+      "column_port": "PC3",
+      "path": "S1 -> R3 -> L3.anode; L3.cathode -> K3"
+    },
+    {
+      "led": "L4",
+      "resistor": "R4",
+      "ohms": 680,
+      "color": "blue",
+      "row": "S1",
+      "row_pin": 11,
+      "row_port": "PD5",
+      "column": "K4",
+      "column_pin": 3,
+      "column_port": "PD1",
+      "path": "S1 -> R4 -> L4.anode; L4.cathode -> K4"
+    },
+    {
+      "led": "L5",
+      "resistor": "R5",
+      "ohms": 1000,
+      "color": "red",
+      "row": "S1",
+      "row_pin": 11,
+      "row_port": "PD5",
+      "column": "K5",
+      "column_pin": 27,
+      "column_port": "PC4",
+      "path": "S1 -> R5 -> L5.anode; L5.cathode -> K5"
+    },
+    {
+      "led": "L6",
+      "resistor": "R6",
+      "ohms": 1000,
+      "color": "green",
+      "row": "S1",
+      "row_pin": 11,
+      "row_port": "PD5",
+      "column": "K6",
+      "column_pin": 28,
+      "column_port": "PC5",
+      "path": "S1 -> R6 -> L6.anode; L6.cathode -> K6"
+    },
+    {
+      "led": "L7",
+      "resistor": "R7",
+      "ohms": 1000,
+      "color": "yellow",
+      "row": "S2",
+      "row_pin": 12,
+      "row_port": "PD6",
+      "column": "K1",
+      "column_pin": 24,
+      "column_port": "PC1",
+      "path": "S2 -> R7 -> L7.anode; L7.cathode -> K1"
+    },
+    {
+      "led": "L8",
+      "resistor": "R8",
+      "ohms": 680,
+      "color": "blue",
+      "row": "S2",
+      "row_pin": 12,
+      "row_port": "PD6",
+      "column": "K2",
+      "column_pin": 25,
+      "column_port": "PC2",
+      "path": "S2 -> R8 -> L8.anode; L8.cathode -> K2"
+    },
+    {
+      "led": "L9",
+      "resistor": "R9",
+      "ohms": 1000,
+      "color": "red",
+      "row": "S2",
+      "row_pin": 12,
+      "row_port": "PD6",
+      "column": "K3",
+      "column_pin": 26,
+      "column_port": "PC3",
+      "path": "S2 -> R9 -> L9.anode; L9.cathode -> K3"
+    },
+    {
+      "led": "L10",
+      "resistor": "R10",
+      "ohms": 1000,
+      "color": "green",
+      "row": "S2",
+      "row_pin": 12,
+      "row_port": "PD6",
+      "column": "K4",
+      "column_pin": 3,
+      "column_port": "PD1",
+      "path": "S2 -> R10 -> L10.anode; L10.cathode -> K4"
+    },
+    {
+      "led": "L11",
+      "resistor": "R11",
+      "ohms": 1000,
+      "color": "yellow",
+      "row": "S2",
+      "row_pin": 12,
+      "row_port": "PD6",
+      "column": "K5",
+      "column_pin": 27,
+      "column_port": "PC4",
+      "path": "S2 -> R11 -> L11.anode; L11.cathode -> K5"
+    },
+    {
+      "led": "L12",
+      "resistor": "R12",
+      "ohms": 1000,
+      "color": "blue",
+      "row": "S2",
+      "row_pin": 12,
+      "row_port": "PD6",
+      "column": "K6",
+      "column_pin": 28,
+      "column_port": "PC5",
+      "path": "S2 -> R12 -> L12.anode; L12.cathode -> K6"
+    },
+    {
+      "led": "L13",
+      "resistor": "R13",
+      "ohms": 1000,
+      "color": "red",
+      "row": "S3",
+      "row_pin": 13,
+      "row_port": "PD7",
+      "column": "K1",
+      "column_pin": 24,
+      "column_port": "PC1",
+      "path": "S3 -> R13 -> L13.anode; L13.cathode -> K1"
+    },
+    {
+      "led": "L14",
+      "resistor": "R14",
+      "ohms": 1000,
+      "color": "green",
+      "row": "S3",
+      "row_pin": 13,
+      "row_port": "PD7",
+      "column": "K2",
+      "column_pin": 25,
+      "column_port": "PC2",
+      "path": "S3 -> R14 -> L14.anode; L14.cathode -> K2"
+    },
+    {
+      "led": "L15",
+      "resistor": "R15",
+      "ohms": 1000,
+      "color": "yellow",
+      "row": "S3",
+      "row_pin": 13,
+      "row_port": "PD7",
+      "column": "K3",
+      "column_pin": 26,
+      "column_port": "PC3",
+      "path": "S3 -> R15 -> L15.anode; L15.cathode -> K3"
+    },
+    {
+      "led": "L16",
+      "resistor": "R16",
+      "ohms": 680,
+      "color": "blue",
+      "row": "S3",
+      "row_pin": 13,
+      "row_port": "PD7",
+      "column": "K4",
+      "column_pin": 3,
+      "column_port": "PD1",
+      "path": "S3 -> R16 -> L16.anode; L16.cathode -> K4"
+    },
+    {
+      "led": "L17",
+      "resistor": "R17",
+      "ohms": 1000,
+      "color": "red",
+      "row": "S3",
+      "row_pin": 13,
+      "row_port": "PD7",
+      "column": "K5",
+      "column_pin": 27,
+      "column_port": "PC4",
+      "path": "S3 -> R17 -> L17.anode; L17.cathode -> K5"
+    },
+    {
+      "led": "L18",
+      "resistor": "R18",
+      "ohms": 1000,
+      "color": "green",
+      "row": "S3",
+      "row_pin": 13,
+      "row_port": "PD7",
+      "column": "K6",
+      "column_pin": 28,
+      "column_port": "PC5",
+      "path": "S3 -> R18 -> L18.anode; L18.cathode -> K6"
+    },
+    {
+      "led": "L19",
+      "resistor": "R19",
+      "ohms": 1000,
+      "color": "yellow",
+      "row": "S4",
+      "row_pin": 14,
+      "row_port": "PB0",
+      "column": "K1",
+      "column_pin": 24,
+      "column_port": "PC1",
+      "path": "S4 -> R19 -> L19.anode; L19.cathode -> K1"
+    },
+    {
+      "led": "L20",
+      "resistor": "R20",
+      "ohms": 680,
+      "color": "blue",
+      "row": "S4",
+      "row_pin": 14,
+      "row_port": "PB0",
+      "column": "K2",
+      "column_pin": 25,
+      "column_port": "PC2",
+      "path": "S4 -> R20 -> L20.anode; L20.cathode -> K2"
+    },
+    {
+      "led": "L21",
+      "resistor": "R21",
+      "ohms": 1000,
+      "color": "red",
+      "row": "S4",
+      "row_pin": 14,
+      "row_port": "PB0",
+      "column": "K3",
+      "column_pin": 26,
+      "column_port": "PC3",
+      "path": "S4 -> R21 -> L21.anode; L21.cathode -> K3"
+    },
+    {
+      "led": "L22",
+      "resistor": "R22",
+      "ohms": 1000,
+      "color": "green",
+      "row": "S4",
+      "row_pin": 14,
+      "row_port": "PB0",
+      "column": "K4",
+      "column_pin": 3,
+      "column_port": "PD1",
+      "path": "S4 -> R22 -> L22.anode; L22.cathode -> K4"
+    },
+    {
+      "led": "L23",
+      "resistor": "R23",
+      "ohms": 1000,
+      "color": "yellow",
+      "row": "S4",
+      "row_pin": 14,
+      "row_port": "PB0",
+      "column": "K5",
+      "column_pin": 27,
+      "column_port": "PC4",
+      "path": "S4 -> R23 -> L23.anode; L23.cathode -> K5"
+    },
+    {
+      "led": "L24",
+      "resistor": "R24",
+      "ohms": 1000,
+      "color": "blue",
+      "row": "S4",
+      "row_pin": 14,
+      "row_port": "PB0",
+      "column": "K6",
+      "column_pin": 28,
+      "column_port": "PC5",
+      "path": "S4 -> R24 -> L24.anode; L24.cathode -> K6"
+    },
+    {
+      "led": "L25",
+      "resistor": "R25",
+      "ohms": 1000,
+      "color": "red",
+      "row": "S5",
+      "row_pin": 15,
+      "row_port": "PB1",
+      "column": "K1",
+      "column_pin": 24,
+      "column_port": "PC1",
+      "path": "S5 -> R25 -> L25.anode; L25.cathode -> K1"
+    },
+    {
+      "led": "L26",
+      "resistor": "R26",
+      "ohms": 1000,
+      "color": "green",
+      "row": "S5",
+      "row_pin": 15,
+      "row_port": "PB1",
+      "column": "K2",
+      "column_pin": 25,
+      "column_port": "PC2",
+      "path": "S5 -> R26 -> L26.anode; L26.cathode -> K2"
+    },
+    {
+      "led": "L27",
+      "resistor": "R27",
+      "ohms": 1000,
+      "color": "yellow",
+      "row": "S5",
+      "row_pin": 15,
+      "row_port": "PB1",
+      "column": "K3",
+      "column_pin": 26,
+      "column_port": "PC3",
+      "path": "S5 -> R27 -> L27.anode; L27.cathode -> K3"
+    },
+    {
+      "led": "L28",
+      "resistor": "R28",
+      "ohms": 680,
+      "color": "blue",
+      "row": "S5",
+      "row_pin": 15,
+      "row_port": "PB1",
+      "column": "K4",
+      "column_pin": 3,
+      "column_port": "PD1",
+      "path": "S5 -> R28 -> L28.anode; L28.cathode -> K4"
+    },
+    {
+      "led": "L29",
+      "resistor": "R29",
+      "ohms": 1000,
+      "color": "red",
+      "row": "S5",
+      "row_pin": 15,
+      "row_port": "PB1",
+      "column": "K5",
+      "column_pin": 27,
+      "column_port": "PC4",
+      "path": "S5 -> R29 -> L29.anode; L29.cathode -> K5"
+    },
+    {
+      "led": "L30",
+      "resistor": "R30",
+      "ohms": 1000,
+      "color": "green",
+      "row": "S5",
+      "row_pin": 15,
+      "row_port": "PB1",
+      "column": "K6",
+      "column_pin": 28,
+      "column_port": "PC5",
+      "path": "S5 -> R30 -> L30.anode; L30.cathode -> K6"
+    }
+  ],
+  "components": [
+    {
+      "ref": "R_RESET",
+      "value": "10 kohm",
+      "connections": [
+        "RESET",
+        "+5V"
+      ],
+      "evidence": "Builder final list/setup guide"
+    },
+    {
+      "ref": "C1",
+      "value": "100 nF",
+      "connections": [
+        "+5V",
+        "GND"
+      ],
+      "placement": "U1 pins 7-8",
+      "evidence": "Builder final list/setup guide"
+    },
+    {
+      "ref": "C2",
+      "value": "100 nF",
+      "connections": [
+        "+5V",
+        "GND"
+      ],
+      "placement": "U1 pins 20-22",
+      "evidence": "Builder final list/setup guide"
+    },
+    {
+      "ref": "C3",
+      "value": "100 nF",
+      "connections": [
+        "AREF",
+        "GND"
+      ],
+      "evidence": "Builder final list/setup guide"
+    },
+    {
+      "ref": "C4",
+      "value": "47 uF / 16 V",
+      "positive": "+5V",
+      "negative": "GND",
+      "evidence": "Interior photograph; visible wiring, not measured"
+    },
+    {
+      "ref": "RV1",
+      "value": "10 kohm",
+      "connections": [
+        "+5V",
+        "POT_WIPER",
+        "GND"
+      ]
+    },
+    {
+      "ref": "SW1",
+      "type": "momentary normally open",
+      "connections": [
+        "BUTTON",
+        "GND"
+      ]
+    },
+    {
+      "ref": "SW2",
+      "type": "ON-OFF-ON",
+      "common": "GND",
+      "contacts": [
+        "SLOW",
+        "FAST"
+      ]
+    },
+    {
+      "ref": "USB1",
+      "type": "USB Type-C input board",
+      "connections": {
+        "VBUS": "+5V",
+        "GND": "GND"
+      },
+      "internal_cc_topology": "unverified"
+    },
+    {
+      "ref": "USB1.R1",
+      "value": "5.1 kohm",
+      "quantity": 1,
+      "connections": "unknown internal daughterboard net",
+      "evidence": "Builder clarification; not inferred as two independent CC resistors"
+    }
+  ]
+}

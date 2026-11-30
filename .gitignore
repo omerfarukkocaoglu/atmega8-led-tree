@@ -1,0 +1,24 @@
+# Build products
+build/
+.pio/
+*.elf
+*.hex
+*.eep
+*.o
+*.a
+*.map
+*.lst
+*.log
+# CAD temporary files
+~$*
+*.sldprt~
+*.sldasm~
+*.bak
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# Private transfer records and untouched media archive are outside this repository
+source-archive/
