@@ -1,28 +1,31 @@
 # Cirkit Designer project status
 
-**Native project: not created. Saved project URL: unavailable. Access status: not established.**
+**Editable-format candidate created offline. Application import/save/export not yet verified. Saved cloud project URL: unavailable.**
 
-Requested application: https://app.cirkitdesigner.com/
+The builder supplied a real `led-resistor.ckt` export. Its archive contains
+`cirkitFile.json` (raven core 15), `project.json`, local custom part definitions,
+PNG images, a pin graph and editable cached wire paths. That observed format
+was used to author [atmega8-led-tree-draft.ckt](atmega8-led-tree-draft.ckt).
 
-No matching dedicated Cirkit Designer connector was found in the available plugin search. An existing Cirkit Designer browser window was detected. The computer-use environment stopped the access attempt because it could not verify the current Windows browser URL with sufficient confidence. No circuit was created, saved, simulated or exported in that application.
+The draft contains the correct custom ATmega8A-PU DIP-28 symbol, all 30 LEDs,
+30 separate series resistors, RESET pull-up, four capacitors, controls, USB
+module and its one reported 5.1 kΩ resistor. The latter's internal CC nets
+remain intentionally unassigned. No Uno or ATmega328P substitute was used.
 
-The files in ../schematics/ are independently generated references; they must not be presented as native Cirkit Designer sources or exports. netlist.json is a documentation netlist, not a claimed import format.
+[26 local structural/source checks](validation.json) passed: 71 parts, 49 nets,
+112 wires, correct physical pins and branch values, controls and AREF isolation,
+archive/image integrity and unchanged firmware. These are not application
+execution, firmware compilation, hardware measurement or simulation results.
 
-## What is needed to finish this section
+Supported live browser control is currently unavailable, so the generated file
+has not been opened, saved or exported in Cirkit Designer. The builder's successful
+import and an application-saved roundtrip are still required before marking it
+verified. See [import instructions](README.md) and [Turkish instructions](README.tr.md).
 
-Provide an accessible, authenticated Cirkit Designer browser session with supported browser control. This is the blocked section; the rest of the repository can be reviewed independently.
+[Full preview](previews/circuit-draft-overview.png), [matrix close-up](previews/matrix-draft-closeup.png),
+[MCU close-up](previews/mcu-draft-closeup.png) and [power/controls](previews/power-controls-draft-closeup.png)
+are independent offline renders of the candidate, not Cirkit Designer exports.
+The existing files in `../schematics/` remain separately generated references.
 
-## Concrete implementation handoff
-
-1. Create an ATmega8A-PU **DIP-28** project; never substitute ATmega328P or Arduino Uno.
-2. If the part is missing, create a custom component from the physical pin table in ../pinout.md and check against the Microchip PDIP pinout.
-3. Place U1, all 30 Rn/Ln pairs, C1–C4, R_RESET, RV1, SW1, SW2 and USB1.
-4. USB1.R1 is one 5.1 kΩ resistor reported at the daughterboard footprint. Its internal CC net is unknown. Keep it inside a clearly annotated USB module boundary; do not invent two CC connections.
-5. Use ../netlist.json and ../led-matrix.csv. Label S1–S5, K1–K6, +5V, GND.
-6. Use a source/anode section, cathode/column section and a separate power/control area. Preserve every Rn/Ln reference.
-7. Compare each wire with the final pin table and firmware register masks.
-8. Save the project; record the actual URL and whether the reviewer can access it.
-9. Export the application's editable native format and full/close-up images. Export SVG/PDF only if supported. Record any later conversion separately.
-10. Do not claim simulation unless it is actually executed with an appropriate model.
-
-No fabricated project file or placeholder URL has been supplied.
+No cloud project link, simulation result or successful application import has
+been fabricated. Application import verification and a saved Cirkit project link are still pending.

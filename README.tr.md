@@ -61,7 +61,7 @@ Satır → ilgili LED'in direnci → LED anodu; katot → sütun. R4, R8, R16, R
 
 [Pin tablosu](hardware/pinout.md) · [BOM](hardware/bom.md) · [Complete circuit PDF](hardware/schematics/complete-circuit-reference.pdf) · [LED placement](hardware/led-placement.png) · [30 kolun eşleşmesi](hardware/led-matrix.csv) · [Besleme ve kontroller](hardware/schematics/power-controls-reference.png)
 
-**Cirkit Designer:** tarayıcı erişimi engellendiği için gerçek proje ve uygulama dışa aktarımı tamamlanamadı. Verilen SVG/PNG/PDF şemalar ayrıca üretilmiş referans çizimleridir; Cirkit Designer çıktısı değildir. Gerçek kaydedilmiş proje bağlantısı yoktur. [Durum kaydı](hardware/cirkit-designer/STATUS.md)
+**Cirkit Designer:** gerçek örnek dışa aktarımının yapısından [düzenlenebilir dosya taslağı](hardware/cirkit-designer/atmega8-led-tree-draft.ckt) hazırlandı. 26 yerel yapı/kaynak kontrolü geçti; uygulama içinde içe aktarma, kaydetme ve dışa aktarma henüz doğrulanmadı. PNG/SVG önizlemeler uygulama dışında üretildi. Kaydedilmiş gerçek bulut proje bağlantısı yoktur. [Durum ve açma adımları](hardware/cirkit-designer/STATUS.md)
 
 Type-C kartının R1 konumuna kullanıcı tarafından bir adet 5,1 kΩ direnç eklenmiştir. Bu direncin CC1/CC2 bağlantısı doğrulanamadı; C-to-C besleme uyumluluğu test edilmiş sayılmaz. Girişte fotoğraftan okunabilen 47 µF / 16 V elektrolitik kondansatör vardır.
 
@@ -97,6 +97,6 @@ Geçmiş başarılı Arduino IDE sonucu: **6106 / 8192 bayt flash**, **387 / 102
 
 Depo hazırlanırken kod bütünlüğü, pinler, 30 LED/direnç kolu, desen maskeleri, bağlantılar ve CAD dönüşümleri kontrol edildi. Yeni fiziksel ölçüm, simülasyon veya uzun dönem testi yapılmadı. [Doğrulama](docs/verification.md)
 
-Eksikler: gerçek Cirkit Designer projesi; Type-C CC bağlantı topolojisi; soket kullanımı; kesin vida ve baskı ayarları. Bilinmeyenler BOM'da açıkça işaretlendi.
+Eksikler: Cirkit dosyasının uygulamada açılış/kayıt doğrulaması; Type-C CC bağlantı topolojisi; soket kullanımı; kesin vida ve baskı ayarları. Bilinmeyenler BOM'da açıkça işaretlendi.
 
 [CV maddeleri ve GitHub bilgileri](docs/portfolio.md) · [Lisans seçenekleri ve atıflar](docs/licensing.md)

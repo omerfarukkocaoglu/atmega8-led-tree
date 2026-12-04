@@ -44,3 +44,7 @@ No supply current, per-pin voltage, LED pulse current or temperature measurement
 For scale only, an ideal upper estimate of six simultaneous 5 V / 680 Ω branches is about 44.1 mA for a row before LED and GPIO voltage drops; this is a calculated bound, not measured current. A real assessment needs the populated LED colors, their forward voltages and source/sink characteristics. Device limits and grouped port currents must be checked against the [Microchip datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATmega8A-Data-Sheet-DS40001974B.pdf).
 
 Proposed measurements are listed separately in [verification.md](../docs/verification.md). The existing working circuit and firmware have not been modified.
+
+## Editable-format Cirkit candidate
+
+An [offline-authored .ckt draft](cirkit-designer/atmega8-led-tree-draft.ckt) contains 71 custom-symbol parts, 49 electrical nets and 112 editable wires. It is based on the builder's real exported archive format. Application import/save/export are pending. [Import instructions and limitations](cirkit-designer/README.md) distinguish the draft and independent previews from actual application results.

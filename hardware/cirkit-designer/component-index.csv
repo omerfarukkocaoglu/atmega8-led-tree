@@ -1,0 +1,72 @@
+﻿Reference,Component,Value / model,Role
+U1,ATmega8A-PU (DIP-28),ATmega8A-PU,"Physical DIP-28 MCU, internal 1 MHz clock"
+R1,R1 · 1 kΩ,1000 Ω,Individual LED current limiting
+L1,L1 · red LED,3 mm / red,Fixed-colour LED
+R2,R2 · 1 kΩ,1000 Ω,Individual LED current limiting
+L2,L2 · green LED,3 mm / green,Fixed-colour LED
+R3,R3 · 1 kΩ,1000 Ω,Individual LED current limiting
+L3,L3 · yellow LED,3 mm / yellow,Fixed-colour LED
+R4,R4 · 680 Ω,680 Ω,Individual LED current limiting
+L4,L4 · blue LED,3 mm / blue,Fixed-colour LED
+R5,R5 · 1 kΩ,1000 Ω,Individual LED current limiting
+L5,L5 · red LED,3 mm / red,Fixed-colour LED
+R6,R6 · 1 kΩ,1000 Ω,Individual LED current limiting
+L6,L6 · green LED,3 mm / green,Fixed-colour LED
+R7,R7 · 1 kΩ,1000 Ω,Individual LED current limiting
+L7,L7 · yellow LED,3 mm / yellow,Fixed-colour LED
+R8,R8 · 680 Ω,680 Ω,Individual LED current limiting
+L8,L8 · blue LED,3 mm / blue,Fixed-colour LED
+R9,R9 · 1 kΩ,1000 Ω,Individual LED current limiting
+L9,L9 · red LED,3 mm / red,Fixed-colour LED
+R10,R10 · 1 kΩ,1000 Ω,Individual LED current limiting
+L10,L10 · green LED,3 mm / green,Fixed-colour LED
+R11,R11 · 1 kΩ,1000 Ω,Individual LED current limiting
+L11,L11 · yellow LED,3 mm / yellow,Fixed-colour LED
+R12,R12 · 1 kΩ,1000 Ω,Individual LED current limiting
+L12,L12 · blue LED,3 mm / blue,Fixed-colour LED
+R13,R13 · 1 kΩ,1000 Ω,Individual LED current limiting
+L13,L13 · red LED,3 mm / red,Fixed-colour LED
+R14,R14 · 1 kΩ,1000 Ω,Individual LED current limiting
+L14,L14 · green LED,3 mm / green,Fixed-colour LED
+R15,R15 · 1 kΩ,1000 Ω,Individual LED current limiting
+L15,L15 · yellow LED,3 mm / yellow,Fixed-colour LED
+R16,R16 · 680 Ω,680 Ω,Individual LED current limiting
+L16,L16 · blue LED,3 mm / blue,Fixed-colour LED
+R17,R17 · 1 kΩ,1000 Ω,Individual LED current limiting
+L17,L17 · red LED,3 mm / red,Fixed-colour LED
+R18,R18 · 1 kΩ,1000 Ω,Individual LED current limiting
+L18,L18 · green LED,3 mm / green,Fixed-colour LED
+R19,R19 · 1 kΩ,1000 Ω,Individual LED current limiting
+L19,L19 · yellow LED,3 mm / yellow,Fixed-colour LED
+R20,R20 · 680 Ω,680 Ω,Individual LED current limiting
+L20,L20 · blue LED,3 mm / blue,Fixed-colour LED
+R21,R21 · 1 kΩ,1000 Ω,Individual LED current limiting
+L21,L21 · red LED,3 mm / red,Fixed-colour LED
+R22,R22 · 1 kΩ,1000 Ω,Individual LED current limiting
+L22,L22 · green LED,3 mm / green,Fixed-colour LED
+R23,R23 · 1 kΩ,1000 Ω,Individual LED current limiting
+L23,L23 · yellow LED,3 mm / yellow,Fixed-colour LED
+R24,R24 · 1 kΩ,1000 Ω,Individual LED current limiting
+L24,L24 · blue LED,3 mm / blue,Fixed-colour LED
+R25,R25 · 1 kΩ,1000 Ω,Individual LED current limiting
+L25,L25 · red LED,3 mm / red,Fixed-colour LED
+R26,R26 · 1 kΩ,1000 Ω,Individual LED current limiting
+L26,L26 · green LED,3 mm / green,Fixed-colour LED
+R27,R27 · 1 kΩ,1000 Ω,Individual LED current limiting
+L27,L27 · yellow LED,3 mm / yellow,Fixed-colour LED
+R28,R28 · 680 Ω,680 Ω,Individual LED current limiting
+L28,L28 · blue LED,3 mm / blue,Fixed-colour LED
+R29,R29 · 1 kΩ,1000 Ω,Individual LED current limiting
+L29,L29 · red LED,3 mm / red,Fixed-colour LED
+R30,R30 · 1 kΩ,1000 Ω,Individual LED current limiting
+L30,L30 · green LED,3 mm / green,Fixed-colour LED
+USB1,USB Type-C input module,5 V input module,Verified VBUS/GND boundary; internal CC wiring unknown
+USB1.R1,USB1.R1 · module resistor,5.1 kΩ,Installed at module R1 footprint; both internal nets intentionally unassigned
+R_RESET,RESET pull-up,10 kΩ,External RESET pull-up
+C1,C1 · 100 nF,100 nF,Supply decoupling
+C2,C2 · 100 nF,100 nF,Supply decoupling
+C3,C3 · 100 nF,100 nF,AREF bypass
+C4,C4 · 47 µF / 16 V,47 µF / 16 V,Polarized input bulk capacitor
+RV1,10 kΩ brightness potentiometer,10 kΩ,ADC0 brightness control
+SW1,Mode push button,Momentary NO,"Mode input, software internal pull-up"
+SW2,Speed toggle ON-OFF-ON,ON-OFF-ON,Slow / LEDs off / fast; MCU stays powered

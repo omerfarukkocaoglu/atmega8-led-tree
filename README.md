@@ -60,7 +60,7 @@ Each branch is row → individual resistor → LED anode; LED cathode → column
 
 [Full physical pin table](hardware/pinout.md) · [BOM](hardware/bom.md) · [Complete circuit PDF](hardware/schematics/complete-circuit-reference.pdf) · [LED placement](hardware/led-placement.png) · [All 30 branches](hardware/led-matrix.csv) · [Power and controls](hardware/schematics/power-controls-reference.png)
 
-**Cirkit Designer status:** native project creation/export was blocked by browser access. The supplied SVG/PNG/PDF reference sheets were generated separately and are **not Cirkit Designer exports**. No saved Cirkit project URL exists. [Status and implementation handoff](hardware/cirkit-designer/STATUS.md)
+**Cirkit Designer status:** an [editable-format draft](hardware/cirkit-designer/atmega8-led-tree-draft.ckt) was authored offline from a real sample export. Its 26 structural/source checks pass; application import/save/export remain unverified. All supplied previews and reference sheets are independent renders, not Cirkit Designer exports. No saved cloud project URL exists. [Status and import instructions](hardware/cirkit-designer/STATUS.md)
 
 The Type-C daughterboard has one added 5.1 kΩ resistor at its R1 position, as reported by the builder. Its CC1/CC2 topology is unverified; USB-C-to-C source compatibility has not been established. A photographed 47 µF / 16 V polarized capacitor is connected at the input. [Hardware notes](hardware/README.md)
 
@@ -115,7 +115,7 @@ These are **past results**, not a new build performed while preparing this repos
 
 Repository preparation checked source integrity, register-to-pin mappings, all 30 branch assignments, resistor counts, glyph masks, relative links, media and CAD conversions. No new firmware compilation, electrical measurements, simulation, power-interruption test or long-term reliability test is claimed. [Verification record](docs/verification.md)
 
-Open items: native Cirkit Designer project/export, Type-C CC topology, socket presence, exact fasteners and exact print settings. [Release checklist](docs/release-checklist.md)
+Open items: verification of Cirkit Designer import/save/export, Type-C CC topology, socket presence, exact fasteners and exact print settings. [Release checklist](docs/release-checklist.md)
 
 ## Project files and attribution
 

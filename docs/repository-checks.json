@@ -29,7 +29,7 @@
     {
       "check": "relative_links",
       "status": "passed",
-      "detail": "100 local Markdown links/images resolve"
+      "detail": "114 local Markdown links/images resolve"
     },
     {
       "check": "personal_paths",
